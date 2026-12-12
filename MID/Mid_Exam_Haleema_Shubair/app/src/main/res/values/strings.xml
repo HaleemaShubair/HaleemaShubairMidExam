@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ArtSpace</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="visit_website">Visit Website</string>
+    <string name="artwork_counter_format">%1$d / %2$d</string>
+    <string name="artwork_details_title">Artwork Details</string>
+    <string name="default_counter">1 / 6</string>
+    <string name="artwork_image_desc">Artwork Image</string>
+    <string name="artist_format">Artist: %1$s</string>
+    <string name="year_format">Creation Year: %1$s</string>
+    <string name="artist_year_format">%1$s (%2$s)</string>
+    <string name="unable_to_open_browser">Unable to open browser</string>
+    <string name="no_website_available">No website available</string>
+</resources>
